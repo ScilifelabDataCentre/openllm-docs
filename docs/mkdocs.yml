@@ -33,6 +33,7 @@ nav:
   - Connect to Mistral Vibe Code: mistralcode.md
   - Connect to Qwen Code: qwencode.md
   - Connect to Claude Code: claudecode.md
+  - Connect to OpenCode: opencode.md
   - Connect to Obsidian: obsidian.md
   - How the service is set up: openllm-setup-advanced.md
 
