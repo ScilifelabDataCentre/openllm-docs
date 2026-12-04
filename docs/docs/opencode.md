@@ -176,7 +176,7 @@ You can use this pattern to add any other available model by changing the model 
 ## Selecting the right model
 
 
-To switch to a different model in OpenCode, you can modify the `opencode.json` configuration file. Follow these steps:
+To switch to a different model in OpenCode, you can modify the `opencode.jsonc` configuration file. Follow these steps:
 
 1. Add a new model entry to the `models` object using the example in the "Adding a new model" section
 2. Update the `model` field to match the model you want to use, for example "scilifelab/gemma3-27b"
@@ -201,16 +201,9 @@ def calculate_pcr_efficiency(cq_values, template_concentrations):
 
 If OpenCode responds with an explanation of the function, your configuration is working correctly.
 
-## Usage tips
-
-- **Be specific in your requests**: Clear, detailed prompts yield better results
-- **Use system prompts**: You can set the context for your requests to guide the model's behavior, for example with an `AGENTS.md` file in your project
-- **Consider token limits**: Large files or complex requests may exceed token limits; break them into smaller chunks when needed
-- **Temperature settings**: For deterministic code generation or explanation, consider setting temperature to 0
-
 ## Troubleshooting
 
-- **SciLifeLab OpenLLM does not show up in `/models`**: Check that your configuration uses the format for your OpenCode version (`opencode --version`), since OpenCode 1.x cannot read the 2.x format. Also check that the file is at `~/.config/opencode/opencode.json` or in the project folder you start OpenCode from, then restart OpenCode (on OpenCode 2.x, run `opencode service restart`).
+- **SciLifeLab OpenLLM does not show up in `/models`**: Check that your configuration uses the format for your OpenCode version (`opencode --version`), since OpenCode 1.x cannot read the 2.x format. Also check that the file is at `~/.config/opencode/opencode.jsonc` or in the project folder you start OpenCode from, then restart OpenCode (on OpenCode 2.x, run `opencode service restart`).
 - **SciLifeLab OpenLLM is not listed in `/connect`**: This is expected. The provider is defined in your configuration file, so you do not need `/connect`. Use `/models` to select a model.
 - **"Unauthorized" or 401 error**: Your API key is invalid or expired. Regenerate it in Open WebUI (**Settings → Account → API Keys**). If you use `{env:...}` or `{file:...}`, check that the variable is set for OpenCode or that the file exists at that path.
 - **"Not Found" or 404 error**: Check that `baseURL` is `https://openllm.scilifelab.se/api`, without `/v1` at the end.
