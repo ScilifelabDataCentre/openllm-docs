@@ -138,7 +138,7 @@ This works the same way on OpenCode 1.x and 2.x, and makes it easier to share yo
 
 ### Adding a new model
 
-To add a different model to your configuration, you need to add a new entry to the `models` object of the `scilifelab` provider. Here's an example of how to add the `gemma3-27b` model, with image input enabled:
+To add a different model to your configuration, you need to add a new entry to the `models` object of the `scilifelab` provider. Here's an example of how to add the `Qwen3.8-27B` model, with image input enabled:
 
 **OpenCode 1.x**
 
@@ -179,7 +179,7 @@ You can use this pattern to add any other available model by changing the model 
 To switch to a different model in OpenCode, you can modify the `opencode.jsonc` configuration file. Follow these steps:
 
 1. Add a new model entry to the `models` object using the example in the "Adding a new model" section
-2. Update the `model` field to match the model you want to use, for example "scilifelab/gemma3-27b"
+2. Update the `model` field to match the model you want to use, for example "scilifelab/Qwen3-235B-A22B"
 3. Save the file and restart OpenCode
 
 You can also switch between the models in your configuration at any time with the `/models` command inside OpenCode.
